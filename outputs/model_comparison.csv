@@ -1,0 +1,4 @@
+Model,Best Val Acc,Params (M)
+AlexNet (original paper style),87.73,57.2
+VGG11,90.19,128.9
+"MobileNetV2 (ours, 10 epochs)",94.88,2.3

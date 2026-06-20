@@ -1,0 +1,17 @@
+# Model weights — too large for GitHub
+model/mobilenetv2_best.pth
+model/AlexNet_best.pth
+model/VGG11_best.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
